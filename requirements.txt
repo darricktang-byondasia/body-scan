@@ -1,0 +1,18 @@
+httpx
+numpy
+opencv-python-headless
+trimesh
+shapely
+scipy
+mediapipe
+rembg[cpu]
+Pillow
+oss2
+python-dotenv
+openai>=1.0.0
+fastapi
+mangum
+uvicorn[standard]>=0.29.0
+python-multipart
+# Keep FC runtime compatible; newer cryptography wheels require newer glibc.
+cryptography<42

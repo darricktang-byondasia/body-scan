@@ -1,0 +1,54 @@
+{
+  "subjects": [
+    {
+      "name": "ashley",
+      "predicted": {
+        "neck_cm": 34.6,
+        "shoulder_cm": 39.5,
+        "upper_arm_cm": 30.3,
+        "upper_chest_cm": 127.0,
+        "waist_cm": 116.6,
+        "hip_cm": 126.0,
+        "thigh_cm": 70.6,
+        "calf_cm": 39.8
+      },
+      "actual": {
+        "neck_cm": 35.0,
+        "shoulder_cm": 43.0,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 98.0,
+        "waist_cm": 85.0,
+        "hip_cm": 104.0,
+        "thigh_cm": 56.0,
+        "calf_cm": 39.0
+      },
+      "error_pct": {
+        "neck_cm": 1.14,
+        "shoulder_cm": 8.14,
+        "upper_arm_cm": 2.26,
+        "upper_chest_cm": 29.59,
+        "waist_cm": 37.18,
+        "hip_cm": 21.15,
+        "thigh_cm": 26.07,
+        "calf_cm": 2.05
+      },
+      "avg_error_pct": 15.95,
+      "n_measures_used": 8,
+      "fit_loss": 0.00496,
+      "selected_model": "female"
+    }
+  ],
+  "per_measure_avg_error_pct": {
+    "neck_cm": 1.14,
+    "shoulder_cm": 8.14,
+    "upper_arm_cm": 2.26,
+    "upper_chest_cm": 29.59,
+    "waist_cm": 37.18,
+    "hip_cm": 21.15,
+    "thigh_cm": 26.07,
+    "calf_cm": 2.05
+  },
+  "overall_avg_error_pct": 15.95,
+  "worst_single_error_pct": 37.18,
+  "n_subjects": 1
+}

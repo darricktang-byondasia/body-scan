@@ -1,0 +1,54 @@
+{
+  "subjects": [
+    {
+      "name": "vince",
+      "predicted": {
+        "neck_cm": 40.2,
+        "shoulder_cm": 48.1,
+        "upper_arm_cm": 30.9,
+        "upper_chest_cm": 97.1,
+        "waist_cm": 86.9,
+        "hip_cm": 101.1,
+        "thigh_cm": 57.9,
+        "calf_cm": 40.7
+      },
+      "actual": {
+        "neck_cm": 41.0,
+        "shoulder_cm": 50.0,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 96.0,
+        "waist_cm": 100.0,
+        "hip_cm": 102.0,
+        "thigh_cm": 56.0,
+        "calf_cm": 41.5
+      },
+      "error_pct": {
+        "neck_cm": 1.95,
+        "shoulder_cm": 3.8,
+        "upper_arm_cm": 0.32,
+        "upper_chest_cm": 1.15,
+        "waist_cm": 13.1,
+        "hip_cm": 0.88,
+        "thigh_cm": 3.39,
+        "calf_cm": 1.93
+      },
+      "avg_error_pct": 3.32,
+      "n_measures_used": 8,
+      "fit_loss": 0.002069,
+      "selected_model": "male"
+    }
+  ],
+  "per_measure_avg_error_pct": {
+    "neck_cm": 1.95,
+    "shoulder_cm": 3.8,
+    "upper_arm_cm": 0.32,
+    "upper_chest_cm": 1.15,
+    "waist_cm": 13.1,
+    "hip_cm": 0.88,
+    "thigh_cm": 3.39,
+    "calf_cm": 1.93
+  },
+  "overall_avg_error_pct": 3.32,
+  "worst_single_error_pct": 13.1,
+  "n_subjects": 1
+}

@@ -1,0 +1,54 @@
+{
+  "subjects": [
+    {
+      "name": "reza",
+      "predicted": {
+        "neck_cm": 44.6,
+        "shoulder_cm": 51.5,
+        "upper_arm_cm": 34.6,
+        "upper_chest_cm": 146.5,
+        "waist_cm": 128.9,
+        "hip_cm": 138.2,
+        "thigh_cm": 85.9,
+        "calf_cm": 44.4
+      },
+      "actual": {
+        "neck_cm": 45.0,
+        "shoulder_cm": 54.0,
+        "upper_arm_cm": 34.0,
+        "upper_chest_cm": 111.0,
+        "waist_cm": 117.0,
+        "hip_cm": 115.0,
+        "thigh_cm": 69.0,
+        "calf_cm": 44.0
+      },
+      "error_pct": {
+        "neck_cm": 0.89,
+        "shoulder_cm": 4.63,
+        "upper_arm_cm": 1.76,
+        "upper_chest_cm": 31.98,
+        "waist_cm": 10.17,
+        "hip_cm": 20.17,
+        "thigh_cm": 24.49,
+        "calf_cm": 0.91
+      },
+      "avg_error_pct": 11.88,
+      "n_measures_used": 8,
+      "fit_loss": 0.002696,
+      "selected_model": "male"
+    }
+  ],
+  "per_measure_avg_error_pct": {
+    "neck_cm": 0.89,
+    "shoulder_cm": 4.63,
+    "upper_arm_cm": 1.76,
+    "upper_chest_cm": 31.98,
+    "waist_cm": 10.17,
+    "hip_cm": 20.17,
+    "thigh_cm": 24.49,
+    "calf_cm": 0.91
+  },
+  "overall_avg_error_pct": 11.88,
+  "worst_single_error_pct": 31.98,
+  "n_subjects": 1
+}

@@ -1,0 +1,82 @@
+# Deploy body-scan to Alibaba Cloud ECS.
+# Builds the Docker image directly on the ECS server — no container registry needed.
+#
+# Existing secrets (already configured):
+#   ACCESS_KEY_ID        — Alibaba RAM access key (also used for OSS model download)
+#   ACCESS_KEY_SECRET    — Alibaba RAM secret key
+#   OSS_ENDPOINT         — OSS endpoint
+#   OSS_BUCKET_NAME      — OSS bucket
+#   QWEN_API_KEY         — Qwen VL API key
+#
+# New secrets to add:
+#   ECS_HOST             — ECS public IP or hostname
+#   ECS_SSH_KEY          — private SSH key for the ECS instance
+#   ECS_SSH_USER         — SSH user, e.g. root
+
+name: Deploy to Alibaba Cloud ECS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-ecs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Copy code to ECS
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.ECS_HOST }}
+          username: ${{ secrets.ECS_SSH_USER }}
+          key: ${{ secrets.ECS_SSH_KEY }}
+          source: "."
+          target: "/app/body-scan"
+          rm: true
+
+      - name: Build and run on ECS
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.ECS_HOST }}
+          username: ${{ secrets.ECS_SSH_USER }}
+          key: ${{ secrets.ECS_SSH_KEY }}
+          envs: ACCESS_KEY_ID,ACCESS_KEY_SECRET,OSS_ENDPOINT,OSS_BUCKET_NAME,QWEN_API_KEY
+          script: |
+            cd /app/body-scan
+
+            docker build -t body-scan:latest .
+
+            docker stop body-scan || true
+            docker rm   body-scan || true
+
+            docker run -d \
+              --name body-scan \
+              --restart unless-stopped \
+              -p 8000:8000 \
+              -v body_scan_models:/app/models \
+              -v body_scan_jobs:/tmp/body-scan-jobs \
+              -e ALICLOUD_ACCESS_KEY="$ACCESS_KEY_ID" \
+              -e ALICLOUD_SECRET_KEY="$ACCESS_KEY_SECRET" \
+              -e ALICLOUD_OSS_ENDPOINT="$OSS_ENDPOINT" \
+              -e ALICLOUD_OSS_BUCKET="$OSS_BUCKET_NAME" \
+              -e QWEN_API_KEY="$QWEN_API_KEY" \
+              -e ORT_NO_CUDA=1 \
+              -e BODY_SCAN_DEVICE=cpu \
+              -e BODY_SCAN_LOG_LEVEL=INFO \
+              body-scan:latest
+
+            docker image prune -f
+        env:
+          ACCESS_KEY_ID: ${{ secrets.ACCESS_KEY_ID }}
+          ACCESS_KEY_SECRET: ${{ secrets.ACCESS_KEY_SECRET }}
+          OSS_ENDPOINT: ${{ secrets.OSS_ENDPOINT }}
+          OSS_BUCKET_NAME: ${{ secrets.OSS_BUCKET_NAME }}
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}

@@ -1,0 +1,223 @@
+[
+  {
+    "name": "deckson",
+    "height_cm": 183,
+    "weight_kg": 76,
+    "gender": "male",
+    "age": 24,
+    "actual": {
+      "neck_cm": 39,
+      "shoulder_cm": 50.5,
+      "upper_arm_cm": 31,
+      "upper_chest_cm": 92,
+      "waist_cm": 89,
+      "hip_cm": 94,
+      "thigh_cm": 57,
+      "calf_cm": 40
+    }
+  },
+  {
+    "name": "darrick",
+    "height_cm": 174,
+    "weight_kg": 78,
+    "gender": "male",
+    "age": 25,
+    "actual": {
+      "neck_cm": 39,
+      "shoulder_cm": 51,
+      "upper_arm_cm": 31,
+      "upper_chest_cm": 97,
+      "waist_cm": 94,
+      "hip_cm": 102,
+      "thigh_cm": 58,
+      "calf_cm": 41
+    }
+  },
+  {
+    "name": "ariana",
+    "height_cm": 164,
+    "weight_kg": 56,
+    "gender": "female",
+    "age": 24,
+    "actual": {
+      "neck_cm": 33,
+      "shoulder_cm": 40.5,
+      "upper_arm_cm": 26,
+      "upper_chest_cm": 87.5,
+      "waist_cm": 75.5,
+      "hip_cm": 88,
+      "thigh_cm": 54,
+      "calf_cm": 36.5
+    }
+  },
+  {
+    "name": "vince",
+    "height_cm": 170,
+    "weight_kg": 80,
+    "gender": "male",
+    "age": 40,
+    "actual": {
+      "neck_cm": 41,
+      "shoulder_cm": 50,
+      "upper_arm_cm": 31,
+      "upper_chest_cm": 96,
+      "waist_cm": 100,
+      "hip_cm": 102,
+      "thigh_cm": 56,
+      "calf_cm": 41.5
+    }
+  },
+  {
+    "name": "reza",
+    "height_cm": 179,
+    "weight_kg": 102,
+    "gender": "male",
+    "age": 38,
+    "actual": {
+      "neck_cm": 45,
+      "shoulder_cm": 54,
+      "upper_arm_cm": 34,
+      "upper_chest_cm": 111,
+      "waist_cm": 117,
+      "hip_cm": 115,
+      "thigh_cm": 69,
+      "calf_cm": 44
+    }
+  },
+  {
+    "name": "umesh",
+    "height_cm": 182,
+    "weight_kg": 102,
+    "gender": "male",
+    "age": 38,
+    "actual": {
+      "neck_cm": 43,
+      "shoulder_cm": 49,
+      "upper_arm_cm": 36,
+      "upper_chest_cm": 116,
+      "waist_cm": 128,
+      "hip_cm": 129,
+      "thigh_cm": 73,
+      "calf_cm": 43
+    }
+  },
+  {
+    "name": "mh",
+    "height_cm": 163,
+    "weight_kg": 50,
+    "gender": "male",
+    "age": 20,
+    "actual": {
+      "neck_cm": 34,
+      "shoulder_cm": 45,
+      "upper_arm_cm": 25,
+      "upper_chest_cm": 80,
+      "waist_cm": 69,
+      "hip_cm": 79,
+      "thigh_cm": 49,
+      "calf_cm": 35
+    }
+  },
+  {
+    "name": "william",
+    "height_cm": 173,
+    "weight_kg": 63,
+    "gender": "male",
+    "age": 35,
+    "actual": {
+      "neck_cm": 34,
+      "shoulder_cm": 49,
+      "upper_arm_cm": 32,
+      "upper_chest_cm": 89,
+      "waist_cm": 80,
+      "hip_cm": 99,
+      "thigh_cm": 50,
+      "calf_cm": 38
+    }
+  },
+  {
+    "name": "wk",
+    "height_cm": 175,
+    "weight_kg": 67,
+    "gender": "male",
+    "age": 29,
+    "actual": {
+      "neck_cm": 41,
+      "shoulder_cm": 46,
+      "upper_arm_cm": 28,
+      "upper_chest_cm": 96,
+      "waist_cm": 86,
+      "hip_cm": 98,
+      "thigh_cm": 53,
+      "calf_cm": 36
+    }
+  },
+  {
+    "name": "ashley",
+    "height_cm": 162,
+    "weight_kg": 63,
+    "gender": "female",
+    "age": 30,
+    "actual": {
+      "neck_cm": 35,
+      "shoulder_cm": 43,
+      "upper_arm_cm": 31,
+      "upper_chest_cm": 98,
+      "waist_cm": 85,
+      "hip_cm": 104,
+      "thigh_cm": 56,
+      "calf_cm": 39
+    }
+  },
+  {
+    "name": "red",
+    "height_cm": 180,
+    "weight_kg": 100,
+    "gender": "male",
+    "age": 36,
+    "actual": {
+      "neck_cm": 43,
+      "shoulder_cm": 53,
+      "upper_arm_cm": 36,
+      "upper_chest_cm": 114,
+      "waist_cm": 110,
+      "hip_cm": 117,
+      "thigh_cm": 61,
+      "calf_cm": 44
+    }
+  },
+  {
+    "name": "intern",
+    "height_cm": 157,
+    "weight_kg": 66,
+    "gender": "female",
+    "age": 21,
+    "actual": {
+      "neck_cm": 36,
+      "shoulder_cm": 41,
+      "upper_arm_cm": 33,
+      "upper_chest_cm": 107,
+      "waist_cm": 95,
+      "hip_cm": 104,
+      "thigh_cm": 63,
+      "calf_cm": 44
+    }
+  },
+  {
+    "name": "ben",
+    "height_cm": 184,
+    "weight_kg": 92,
+    "gender": "male",
+    "age": 35,
+    "actual": {
+      "neck_cm": 39,
+      "shoulder_cm": 55,
+      "upper_arm_cm": 36,
+      "upper_chest_cm": 99,
+      "waist_cm": 86,
+      "hip_cm": 104,
+      "thigh_cm": 60,
+      "calf_cm": 41
+    }
+  }
+]

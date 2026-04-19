@@ -1,0 +1,535 @@
+{
+  "subjects": [
+    {
+      "name": "deckson/01",
+      "predicted": {
+        "neck_cm": 38.5,
+        "shoulder_cm": 49.3,
+        "upper_arm_cm": 30.7,
+        "upper_chest_cm": 92.9,
+        "waist_cm": 87.0,
+        "hip_cm": 93.9,
+        "thigh_cm": 57.1,
+        "calf_cm": 39.4
+      },
+      "actual": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 50.5,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 92.0,
+        "waist_cm": 89.0,
+        "hip_cm": 94.0,
+        "thigh_cm": 57.0,
+        "calf_cm": 40.0
+      },
+      "error_pct": {
+        "neck_cm": 1.28,
+        "shoulder_cm": 2.38,
+        "upper_arm_cm": 0.97,
+        "upper_chest_cm": 0.98,
+        "waist_cm": 2.25,
+        "hip_cm": 0.11,
+        "thigh_cm": 0.18,
+        "calf_cm": 1.5
+      },
+      "avg_error_pct": 1.2,
+      "n_measures_used": 8,
+      "fit_loss": 0.00205,
+      "selected_model": "male"
+    },
+    {
+      "name": "deckson/02",
+      "predicted": {
+        "neck_cm": 38.5,
+        "shoulder_cm": 48.5,
+        "upper_arm_cm": 30.8,
+        "upper_chest_cm": 93.2,
+        "waist_cm": 87.4,
+        "hip_cm": 94.2,
+        "thigh_cm": 57.2,
+        "calf_cm": 39.6
+      },
+      "actual": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 50.5,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 92.0,
+        "waist_cm": 89.0,
+        "hip_cm": 94.0,
+        "thigh_cm": 57.0,
+        "calf_cm": 40.0
+      },
+      "error_pct": {
+        "neck_cm": 1.28,
+        "shoulder_cm": 3.96,
+        "upper_arm_cm": 0.65,
+        "upper_chest_cm": 1.3,
+        "waist_cm": 1.8,
+        "hip_cm": 0.21,
+        "thigh_cm": 0.35,
+        "calf_cm": 1.0
+      },
+      "avg_error_pct": 1.32,
+      "n_measures_used": 8,
+      "fit_loss": 0.002452,
+      "selected_model": "male"
+    },
+    {
+      "name": "deckson/03",
+      "predicted": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 49.0,
+        "upper_arm_cm": 31.1,
+        "upper_chest_cm": 93.4,
+        "waist_cm": 88.0,
+        "hip_cm": 94.6,
+        "thigh_cm": 57.6,
+        "calf_cm": 39.8
+      },
+      "actual": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 50.5,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 92.0,
+        "waist_cm": 89.0,
+        "hip_cm": 94.0,
+        "thigh_cm": 57.0,
+        "calf_cm": 40.0
+      },
+      "error_pct": {
+        "neck_cm": 0.0,
+        "shoulder_cm": 2.97,
+        "upper_arm_cm": 0.32,
+        "upper_chest_cm": 1.52,
+        "waist_cm": 1.12,
+        "hip_cm": 0.64,
+        "thigh_cm": 1.05,
+        "calf_cm": 0.5
+      },
+      "avg_error_pct": 1.02,
+      "n_measures_used": 8,
+      "fit_loss": 0.003115,
+      "selected_model": "male"
+    },
+    {
+      "name": "darrick/01",
+      "predicted": {
+        "neck_cm": 39.9,
+        "shoulder_cm": 46.4,
+        "upper_arm_cm": 31.4,
+        "upper_chest_cm": 95.9,
+        "waist_cm": 93.8,
+        "hip_cm": 99.7,
+        "thigh_cm": 58.1,
+        "calf_cm": 40.6
+      },
+      "actual": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 51.0,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 97.0,
+        "waist_cm": 94.0,
+        "hip_cm": 102.0,
+        "thigh_cm": 58.0,
+        "calf_cm": 41.0
+      },
+      "error_pct": {
+        "neck_cm": 2.31,
+        "shoulder_cm": 9.02,
+        "upper_arm_cm": 1.29,
+        "upper_chest_cm": 1.13,
+        "waist_cm": 0.21,
+        "hip_cm": 2.25,
+        "thigh_cm": 0.17,
+        "calf_cm": 0.98
+      },
+      "avg_error_pct": 2.17,
+      "n_measures_used": 8,
+      "fit_loss": 0.004775,
+      "selected_model": "male"
+    },
+    {
+      "name": "darrick/02",
+      "predicted": {
+        "neck_cm": 40.0,
+        "shoulder_cm": 46.8,
+        "upper_arm_cm": 31.5,
+        "upper_chest_cm": 96.3,
+        "waist_cm": 94.2,
+        "hip_cm": 99.9,
+        "thigh_cm": 58.3,
+        "calf_cm": 40.7
+      },
+      "actual": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 51.0,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 97.0,
+        "waist_cm": 94.0,
+        "hip_cm": 102.0,
+        "thigh_cm": 58.0,
+        "calf_cm": 41.0
+      },
+      "error_pct": {
+        "neck_cm": 2.56,
+        "shoulder_cm": 8.24,
+        "upper_arm_cm": 1.61,
+        "upper_chest_cm": 0.72,
+        "waist_cm": 0.21,
+        "hip_cm": 2.06,
+        "thigh_cm": 0.52,
+        "calf_cm": 0.73
+      },
+      "avg_error_pct": 2.08,
+      "n_measures_used": 8,
+      "fit_loss": 0.004702,
+      "selected_model": "male"
+    },
+    {
+      "name": "darrick/03",
+      "predicted": {
+        "neck_cm": 39.7,
+        "shoulder_cm": 47.8,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 95.5,
+        "waist_cm": 93.3,
+        "hip_cm": 99.3,
+        "thigh_cm": 57.8,
+        "calf_cm": 40.6
+      },
+      "actual": {
+        "neck_cm": 39.0,
+        "shoulder_cm": 51.0,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 97.0,
+        "waist_cm": 94.0,
+        "hip_cm": 102.0,
+        "thigh_cm": 58.0,
+        "calf_cm": 41.0
+      },
+      "error_pct": {
+        "neck_cm": 1.79,
+        "shoulder_cm": 6.27,
+        "upper_arm_cm": 0.0,
+        "upper_chest_cm": 1.55,
+        "waist_cm": 0.74,
+        "hip_cm": 2.65,
+        "thigh_cm": 0.34,
+        "calf_cm": 0.98
+      },
+      "avg_error_pct": 1.79,
+      "n_measures_used": 8,
+      "fit_loss": 0.003487,
+      "selected_model": "male"
+    },
+    {
+      "name": "ariana/without_jacket",
+      "predicted": {
+        "neck_cm": 33.2,
+        "shoulder_cm": 39.2,
+        "upper_arm_cm": 26.3,
+        "upper_chest_cm": 87.2,
+        "waist_cm": 74.2,
+        "hip_cm": 88.3,
+        "thigh_cm": 54.3,
+        "calf_cm": 36.4
+      },
+      "actual": {
+        "neck_cm": 33.0,
+        "shoulder_cm": 40.5,
+        "upper_arm_cm": 26.0,
+        "upper_chest_cm": 87.5,
+        "waist_cm": 75.5,
+        "hip_cm": 88.0,
+        "thigh_cm": 54.0,
+        "calf_cm": 36.5
+      },
+      "error_pct": {
+        "neck_cm": 0.61,
+        "shoulder_cm": 3.21,
+        "upper_arm_cm": 1.15,
+        "upper_chest_cm": 0.34,
+        "waist_cm": 1.72,
+        "hip_cm": 0.34,
+        "thigh_cm": 0.56,
+        "calf_cm": 0.27
+      },
+      "avg_error_pct": 1.03,
+      "n_measures_used": 8,
+      "fit_loss": 0.005175,
+      "selected_model": "female"
+    },
+    {
+      "name": "ariana/with_jacket",
+      "predicted": {
+        "neck_cm": 33.7,
+        "shoulder_cm": 38.6,
+        "upper_arm_cm": 27.6,
+        "upper_chest_cm": 88.8,
+        "waist_cm": 76.2,
+        "hip_cm": 90.3,
+        "thigh_cm": 55.4,
+        "calf_cm": 36.9
+      },
+      "actual": {
+        "neck_cm": 33.0,
+        "shoulder_cm": 40.5,
+        "upper_arm_cm": 26.0,
+        "upper_chest_cm": 87.5,
+        "waist_cm": 75.5,
+        "hip_cm": 88.0,
+        "thigh_cm": 54.0,
+        "calf_cm": 36.5
+      },
+      "error_pct": {
+        "neck_cm": 2.12,
+        "shoulder_cm": 4.69,
+        "upper_arm_cm": 6.15,
+        "upper_chest_cm": 1.49,
+        "waist_cm": 0.93,
+        "hip_cm": 2.61,
+        "thigh_cm": 2.59,
+        "calf_cm": 1.1
+      },
+      "avg_error_pct": 2.71,
+      "n_measures_used": 8,
+      "fit_loss": 0.00643,
+      "selected_model": "female"
+    },
+    {
+      "name": "vince",
+      "predicted": {
+        "neck_cm": 40.1,
+        "shoulder_cm": 48.1,
+        "upper_arm_cm": 30.6,
+        "upper_chest_cm": 97.3,
+        "waist_cm": 96.4,
+        "hip_cm": 102.3,
+        "thigh_cm": 57.9,
+        "calf_cm": 40.9
+      },
+      "actual": {
+        "neck_cm": 41.0,
+        "shoulder_cm": 50.0,
+        "upper_arm_cm": 31.0,
+        "upper_chest_cm": 96.0,
+        "waist_cm": 100.0,
+        "hip_cm": 102.0,
+        "thigh_cm": 56.0,
+        "calf_cm": 41.5
+      },
+      "error_pct": {
+        "neck_cm": 2.2,
+        "shoulder_cm": 3.8,
+        "upper_arm_cm": 1.29,
+        "upper_chest_cm": 1.35,
+        "waist_cm": 3.6,
+        "hip_cm": 0.29,
+        "thigh_cm": 3.39,
+        "calf_cm": 1.45
+      },
+      "avg_error_pct": 2.17,
+      "n_measures_used": 8,
+      "fit_loss": 0.002063,
+      "selected_model": "male"
+    },
+    {
+      "name": "cristelle",
+      "predicted": {
+        "neck_cm": 30.3,
+        "shoulder_cm": 39.7,
+        "upper_arm_cm": 21.5,
+        "upper_chest_cm": 78.0,
+        "waist_cm": 68.7,
+        "hip_cm": 77.8,
+        "thigh_cm": 48.4,
+        "calf_cm": 33.9
+      },
+      "actual": {
+        "neck_cm": 30.0,
+        "shoulder_cm": 41.0,
+        "upper_arm_cm": 21.0,
+        "upper_chest_cm": 78.0,
+        "waist_cm": 70.0,
+        "hip_cm": 77.0,
+        "thigh_cm": null,
+        "calf_cm": null
+      },
+      "error_pct": {
+        "neck_cm": 1.0,
+        "shoulder_cm": 3.17,
+        "upper_arm_cm": 2.38,
+        "upper_chest_cm": 0.0,
+        "waist_cm": 1.86,
+        "hip_cm": 1.04,
+        "thigh_cm": null,
+        "calf_cm": null
+      },
+      "avg_error_pct": 1.57,
+      "n_measures_used": 6,
+      "fit_loss": 0.003719,
+      "selected_model": "female"
+    },
+    {
+      "name": "reza/01",
+      "predicted": {
+        "neck_cm": 44.9,
+        "shoulder_cm": 50.9,
+        "upper_arm_cm": 34.5,
+        "upper_chest_cm": 110.5,
+        "waist_cm": 110.4,
+        "hip_cm": 113.5,
+        "thigh_cm": 64.2,
+        "calf_cm": 43.6
+      },
+      "actual": {
+        "neck_cm": 45.0,
+        "shoulder_cm": 54.0,
+        "upper_arm_cm": 34.0,
+        "upper_chest_cm": 111.0,
+        "waist_cm": 117.0,
+        "hip_cm": 115.0,
+        "thigh_cm": 69.0,
+        "calf_cm": 44.0
+      },
+      "error_pct": {
+        "neck_cm": 0.22,
+        "shoulder_cm": 5.74,
+        "upper_arm_cm": 1.47,
+        "upper_chest_cm": 0.45,
+        "waist_cm": 5.64,
+        "hip_cm": 1.3,
+        "thigh_cm": 6.96,
+        "calf_cm": 0.91
+      },
+      "avg_error_pct": 2.84,
+      "n_measures_used": 8,
+      "fit_loss": 0.00218,
+      "selected_model": "male"
+    },
+    {
+      "name": "reza/02",
+      "predicted": {
+        "neck_cm": 44.7,
+        "shoulder_cm": 50.9,
+        "upper_arm_cm": 34.5,
+        "upper_chest_cm": 111.3,
+        "waist_cm": 111.6,
+        "hip_cm": 114.4,
+        "thigh_cm": 64.0,
+        "calf_cm": 43.5
+      },
+      "actual": {
+        "neck_cm": 45.0,
+        "shoulder_cm": 54.0,
+        "upper_arm_cm": 34.0,
+        "upper_chest_cm": 111.0,
+        "waist_cm": 117.0,
+        "hip_cm": 115.0,
+        "thigh_cm": 69.0,
+        "calf_cm": 44.0
+      },
+      "error_pct": {
+        "neck_cm": 0.67,
+        "shoulder_cm": 5.74,
+        "upper_arm_cm": 1.47,
+        "upper_chest_cm": 0.27,
+        "waist_cm": 4.62,
+        "hip_cm": 0.52,
+        "thigh_cm": 7.25,
+        "calf_cm": 1.14
+      },
+      "avg_error_pct": 2.71,
+      "n_measures_used": 8,
+      "fit_loss": 0.001882,
+      "selected_model": "male"
+    },
+    {
+      "name": "reza/03",
+      "predicted": {
+        "neck_cm": 45.0,
+        "shoulder_cm": 52.3,
+        "upper_arm_cm": 34.6,
+        "upper_chest_cm": 110.7,
+        "waist_cm": 110.7,
+        "hip_cm": 113.8,
+        "thigh_cm": 64.3,
+        "calf_cm": 43.7
+      },
+      "actual": {
+        "neck_cm": 45.0,
+        "shoulder_cm": 54.0,
+        "upper_arm_cm": 34.0,
+        "upper_chest_cm": 111.0,
+        "waist_cm": 117.0,
+        "hip_cm": 115.0,
+        "thigh_cm": 69.0,
+        "calf_cm": 44.0
+      },
+      "error_pct": {
+        "neck_cm": 0.0,
+        "shoulder_cm": 3.15,
+        "upper_arm_cm": 1.76,
+        "upper_chest_cm": 0.27,
+        "waist_cm": 5.38,
+        "hip_cm": 1.04,
+        "thigh_cm": 6.81,
+        "calf_cm": 0.68
+      },
+      "avg_error_pct": 2.39,
+      "n_measures_used": 8,
+      "fit_loss": 0.00269,
+      "selected_model": "male"
+    },
+    {
+      "name": "umesh",
+      "predicted": {
+        "neck_cm": 44.9,
+        "shoulder_cm": 52.4,
+        "upper_arm_cm": 34.7,
+        "upper_chest_cm": 111.7,
+        "waist_cm": 111.8,
+        "hip_cm": 116.5,
+        "thigh_cm": 64.4,
+        "calf_cm": 44.2
+      },
+      "actual": {
+        "neck_cm": 43.0,
+        "shoulder_cm": 49.0,
+        "upper_arm_cm": 36.0,
+        "upper_chest_cm": 116.0,
+        "waist_cm": 128.0,
+        "hip_cm": 129.0,
+        "thigh_cm": 73.0,
+        "calf_cm": 43.0
+      },
+      "error_pct": {
+        "neck_cm": 4.42,
+        "shoulder_cm": 6.94,
+        "upper_arm_cm": 3.61,
+        "upper_chest_cm": 3.71,
+        "waist_cm": 12.66,
+        "hip_cm": 9.69,
+        "thigh_cm": 11.78,
+        "calf_cm": 2.79
+      },
+      "avg_error_pct": 6.95,
+      "n_measures_used": 8,
+      "fit_loss": 0.003015,
+      "selected_model": "male"
+    }
+  ],
+  "per_measure_avg_error_pct": {
+    "neck_cm": 1.46,
+    "shoulder_cm": 4.95,
+    "upper_arm_cm": 1.72,
+    "upper_chest_cm": 1.08,
+    "waist_cm": 3.05,
+    "hip_cm": 1.77,
+    "thigh_cm": 3.23,
+    "calf_cm": 1.08
+  },
+  "overall_avg_error_pct": 2.29,
+  "worst_single_error_pct": 12.66,
+  "n_subjects": 14
+}

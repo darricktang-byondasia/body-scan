@@ -1,0 +1,42 @@
+{
+  "smplx_male": {
+    "version": "1.1.0",
+    "filename": "SMPLX_MALE.pkl",
+    "local_path": "smplx/SMPLX_MALE.pkl",
+    "oss_path": "smplx/SMPLX_MALE.pkl",
+    "sha256": "AF7EBC82E44CF098598685474C0592049DDFACA8E850FEB0C2B88343F9AACEE3",
+    "description": "SMPL-X male model."
+  },
+  "smplx_female": {
+    "version": "1.1.0",
+    "filename": "SMPLX_FEMALE.pkl",
+    "local_path": "smplx/SMPLX_FEMALE.pkl",
+    "oss_path": "smplx/SMPLX_FEMALE.pkl",
+    "sha256": "F3AC7AF258FD217AB480B839C011545E5826CFA333AB34B3C98244EE3039BDDD",
+    "description": "SMPL-X female model."
+  },
+  "smplx_neutral": {
+    "version": "1.1.0",
+    "filename": "SMPLX_NEUTRAL.pkl",
+    "local_path": "smplx/SMPLX_NEUTRAL.pkl",
+    "oss_path": "smplx/SMPLX_NEUTRAL.pkl",
+    "sha256": "381C808965DEB4F5E845F8C3EDDB0CD69930CC72E5774CE4F34C4CE3CF058361",
+    "description": "SMPL-X neutral model fallback."
+  },
+  "u2net_human_seg": {
+    "version": "1.0.0",
+    "filename": "u2net_human_seg.onnx",
+    "local_path": "u2net_human_seg.onnx",
+    "oss_path": "rembg/u2net_human_seg.onnx",
+    "sha256": "01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c",
+    "description": "rembg human segmentation model."
+  },
+  "pose_landmarker_heavy": {
+    "version": "1.0.0",
+    "filename": "pose_landmarker_heavy.task",
+    "local_path": "pose_landmarker_heavy.task",
+    "oss_path": "landmark/pose_landmarker_heavy.task",
+    "sha256": "64437AF838A65D18E5BA7A0D39B465540069BC8AAE8308DE3E318AAD31FCBC7B",
+    "description": "MediaPipe pose landmarker model used for landmark detection."
+  }
+}

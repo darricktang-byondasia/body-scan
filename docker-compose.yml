@@ -1,0 +1,37 @@
+services:
+  body-scan:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: body-scan:latest
+    ports:
+      - "8000:8000"
+    environment:
+      # Alibaba Cloud credentials — use .env file or override here
+      ALICLOUD_ACCESS_KEY: ${ALICLOUD_ACCESS_KEY}
+      ALICLOUD_SECRET_KEY: ${ALICLOUD_SECRET_KEY}
+      ALICLOUD_OSS_ENDPOINT: ${ALICLOUD_OSS_ENDPOINT}
+      ALICLOUD_OSS_BUCKET: ${ALICLOUD_OSS_BUCKET}
+      QWEN_API_KEY: ${QWEN_API_KEY}
+      # Runtime config
+      MODELS_DIR: /app/models
+      BODY_SCAN_DEVICE: cpu
+      BODY_SCAN_LOG_LEVEL: INFO
+      ORT_NO_CUDA: "1"
+      CORS_ORIGINS: "*"
+    volumes:
+      # Persist downloaded models across restarts
+      - models_cache:/app/models
+      # Persist job outputs
+      - job_outputs:/tmp/body-scan-jobs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+volumes:
+  models_cache:
+  job_outputs:

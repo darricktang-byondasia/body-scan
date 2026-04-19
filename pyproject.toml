@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "body-scan"
+version = "0.1.0"
+description = "Multi-view body scan pipeline with segmentation, SMPL-X fitting, and postprocessing."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "trimesh",
+  "shapely",
+  "scipy",
+  "Pillow",
+  "oss2",
+  "python-dotenv",
+  "openai>=1.0.0",
+  "aliyun-mns",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]

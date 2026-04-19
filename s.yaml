@@ -1,0 +1,64 @@
+# FC3 FastAPI HTTP app. POST /scan submits a job; GET /scan/{job_id}/events streams status/result via SSE.
+# Do not set environmentVariables whose names start with FC_ — Alibaba Function Compute reserves them.
+#
+# Invoke: after deploy, use the HTTP trigger URL from the console or `s info`.
+# Body for POST /scan: front_image_url, side_image_url, height_cm, weight_kg, optional job_id.
+#
+# Deploy (recommended with FC Layer):
+#   1) Build layer zip with python dependencies under ./python
+#   2) Publish layer, copy latest version ARN
+#   3) export FC_DEPENDENCY_LAYER_ARN=<your-layer-arn>
+#   4) export ALIBABA_ACCESS_KEY_ID=... ALIBABA_ACCESS_KEY_SECRET=...
+#   5) export ALICLOUD_OSS_ENDPOINT=... ALICLOUD_OSS_BUCKET=...
+#   6) s deploy -y --use-local
+
+edition: 3.0.0
+name: body-scan
+access: default
+
+vars:
+  region: ap-southeast-3
+  functionName: body-scan-job
+  dependencyLayerArn: ${env(FC_DEPENDENCY_LAYER_ARN)}
+  opencvLayerArn: ${env(FC_OPENCV_LAYER_ARN)}
+  libgles2LayerArn: ${env(FC_LIBGLES2_LAYER_ARN)}
+
+resources:
+  body_scan_job:
+    component: fc3
+    props:
+      region: ${vars.region}
+      functionName: ${vars.functionName}
+      runtime: python3.10
+      handler: body_scan.api.handler
+      timeout: 600
+      memorySize: 8192
+      cpu: 2.0
+      diskSize: 10240
+      layers:
+        - ${vars.dependencyLayerArn}
+        - ${vars.opencvLayerArn}
+        - ${vars.libgles2LayerArn}
+      environmentVariables:
+        LD_LIBRARY_PATH: /opt/lib:/opt/python/lib
+        PYTHONPATH: /opt/python:/code
+        MODELS_DIR: /tmp/body-scan-models
+        U2NET_HOME: /tmp/body-scan-models
+        BODY_SCAN_LOG_LEVEL: INFO
+        ALIBABA_ACCESS_KEY_ID: ${env(ALIBABA_ACCESS_KEY_ID)}
+        ALIBABA_ACCESS_KEY_SECRET: ${env(ALIBABA_ACCESS_KEY_SECRET)}
+        QWEN_API_KEY: ${env(QWEN_API_KEY)}
+        ALICLOUD_OSS_ENDPOINT: ${env(ALICLOUD_OSS_ENDPOINT)}
+        ALICLOUD_OSS_BUCKET: ${env(ALICLOUD_OSS_BUCKET)}
+      code: ./
+      provisionConfig:
+        - qualifier: LATEST
+          target: 1
+      triggers:
+        - triggerName: httpTrigger
+          triggerType: http
+          triggerConfig:
+            authType: anonymous
+            methods:
+              - GET
+              - POST
